@@ -1,0 +1,1 @@
+Прототип для GUI находится по адресу https://github.com/GeekBrainsRepository/PersonRank/tree/slave/Desktop_GUI_user/Прототип.ep

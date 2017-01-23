@@ -1,72 +1,72 @@
-Для статистик 
+`Для статистик `
 
 
-service.addr/stat/getplist
-Возвращает список персон
-Предварительный формат данных:
-JSON , пары ключ:значение  (id:person_name)
-Пример:
-{"1":"First","2":"Second"}
+`service.addr/stat/getplist`
+`Возвращает список персон`
+`Предварительный формат данных:`
+`JSON , пары ключ:значение  (id:person_name)`
+`Пример:`
+`{"1":"First","2":"Second"}`
 
-service.addr/stat/getrlist
-возвращает список ресурсов
-Предварительный формат данных:
-JSON , пары ключ:значение  (id:url)
-Пример:
-{"1":"First","2":"Second"}
-
-
-service.addr/stat/daily/{resource_id}/{person_id}/{date}
-возвращает статистику по реурсу resource_id для персоны person_id за дату date
+`service.addr/stat/getrlist`
+`возвращает список ресурсов`
+`Предварительный формат данных:`
+`JSON , пары ключ:значение  (id:url)`
+`Пример:`
+`{"1":"First","2":"Second"}`
 
 
-service.addr/stat/common/{resource_id}
-возвращает общую статистику по ресурсу resource_id
+`service.addr/stat/daily/{resource_id}/{person_id}/{date}`
+`возвращает статистику по реурсу resource_id для персоны person_id за дату date`
+
+
+`service.addr/stat/common/{resource_id}`
+`возвращает общую статистику по ресурсу resource_id`
  
-Администрирование
+`Администрирование`
 
-Получить списки ресурсов и ключевых слов лучше через 
-service.addr/stat/getplist
-service.addr/stat/getrlist
+`Получить списки ресурсов и ключевых слов лучше через `
+`service.addr/stat/getplist`
+`service.addr/stat/getrlist`
  
-@DELETE
-service.addr/admin/person/{id}
-Удаление личности
+`@DELETE`
+`service.addr/admin/person/{id}`
+`Удаление личности`
 
-@PUT
-service.addr/admin/person/{id}
-обновление личности
+`@PUT`
+`service.addr/admin/person/{id}`
+`обновление личности`
 
-@POST
-service.addr/admin/person
-Добавление личности
+`@POST`
+`service.addr/admin/person`
+`Добавление личности`
 
 
 
-@DELETE
-service.addr/admin/site/{id}
-Удаление сайта
+`@DELETE`
+`service.addr/admin/site/{id}`
+`Удаление сайта`
 
-@PUT
-service.addr/admin/site/{id}
-обновление сайта
+`@PUT`
+`service.addr/admin/site/{id}`
+`обновление сайта`
 
-@POST
-service.addr/admin/site
-Добавление сайта
+`@POST`
+`service.addr/admin/site`
+`Добавление сайта`
 
-@GET
-service.addr/admin/keyword
-Получение списка ключевых слов
+`@GET`
+`service.addr/admin/keyword`
+`Получение списка ключевых слов`
 
-@DELETE
-service.addr/admin/keyword/{id}
-Удаление ключевого слова
+`@DELETE`
+`service.addr/admin/keyword/{id}`
+`Удаление ключевого слова`
 
-@PUT
-service.addr/admin/keyword/{id}
-обновление ключевого слова
+`@PUT`
+`service.addr/admin/keyword/{id}`
+`обновление ключевого слова`
 
-@POST
-service.addr/admin/keyword
-Добавление ключевого слова
+`@POST`
+`service.addr/admin/keyword`
+`Добавление ключевого слова`

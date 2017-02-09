@@ -46,10 +46,10 @@ REST API v 1.0
 /site/{id}/{name}
 /keyword/{id}/{name}/{personId}
 /registration
-bq.  принимает String[] где первое значение логин второе пароль
-bq.  возвращает HttpStatus.CREATED
-bq.  пример запроса на регистрацию
-bq.  public static void reg(String login, String password){
+bq.   принимает String[] где первое значение логин второе пароль
+bq.   возвращает HttpStatus.CREATED
+bq.   пример запроса на регистрацию
+bq.   public static void reg(String login, String password){
 bq.          final String url = "http://37.194.87.95:30000/registration";
 
 bq.          String[] strings = new String[2];

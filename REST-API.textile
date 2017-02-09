@@ -46,20 +46,20 @@ REST API v 1.0
 /site/{id}/{name}
 /keyword/{id}/{name}/{personId}
 /registration
-   принимает String[] где первое значение логин второе пароль
-   возвращает HttpStatus.CREATED
-   пример запроса на регистрацию
-   public static void reg(String login, String password){
-          final String url = "http://37.194.87.95:30000/registration";
+bq.    принимает String[] где первое значение логин второе пароль
+bq.    возвращает HttpStatus.CREATED
+bq.    пример запроса на регистрацию
+bq.    public static void reg(String login, String password){
+bq.           final String url = "http://37.194.87.95:30000/registration";
 
-          String[] strings = new String[2];
-          strings[0] = login;
-          strings[1] = password;
-          RestTemplate restTemplate = new RestTemplate();
-          try {
-          restTemplate.postForObject(url, strings, String[].class);
-          } catch (final HttpClientErrorException e) {
-              System.out.println(e.getStatusCode());
-              System.out.println(e.getResponseBodyAsString());
-          }
-      }
+bq.           String[] strings = new String[2];
+bq.           strings[0] = login;
+bq.           strings[1] = password;
+bq.           RestTemplate restTemplate = new RestTemplate();
+bq.           try {
+bq.           restTemplate.postForObject(url, strings, String[].class);
+bq.           } catch (final HttpClientErrorException e) {
+bq.               System.out.println(e.getStatusCode());
+bq.               System.out.println(e.getResponseBodyAsString());
+bq.           }
+bq.       }

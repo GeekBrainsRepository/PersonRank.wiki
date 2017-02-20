@@ -37,25 +37,25 @@
 
 ![](https://github.com/GeekBrainsRepository/PersonRank/blob/master/review/window3.png)
 
-**Рисунок 5 ** - Выбор "общей статистики" в меню программы;
+**Рисунок 5** - Выбор "общей статистики" в меню программы;
 
 ![](https://github.com/GeekBrainsRepository/PersonRank/blob/master/review/window2.png)
 
-**Рисунок 6 ** - Выбор списка сайтов;
+**Рисунок 6** - Выбор списка сайтов;
 
 ![](https://github.com/GeekBrainsRepository/PersonRank/blob/master/review/window5.png)
 
-**Рисунок 7 ** - Выбор необходимого сайта;
+**Рисунок 7** - Выбор необходимого сайта;
 
 ![](https://github.com/GeekBrainsRepository/PersonRank/blob/master/review/window4.png)
 
-**Рисунок 8 ** - Подтверждение выбора;
+**Рисунок 8** - Подтверждение выбора;
 
 ![](https://github.com/GeekBrainsRepository/PersonRank/blob/master/review/window6.png)
 
-**Рисунок 9 ** - Выбор типа отображения статистики;
+**Рисунок 9** - Выбор типа отображения статистики;
 
 ![](https://github.com/GeekBrainsRepository/PersonRank/blob/master/review/window8.png)
 ![](https://github.com/GeekBrainsRepository/PersonRank/blob/master/review/window7.png)
 
-**Рисунок 10 ** - Общая статистика в виде таблицы и диаграммы;
+**Рисунок 10** - Общая статистика в виде таблицы и диаграммы;

@@ -29,7 +29,8 @@
 
 ## 2.1 Общая статистика
 
-Общая статистика отображает общий рейтинг персон согласно выбранному сайту.
+Общая статистика отображает общий рейтинг персон на определенном сайте. Под рейтингом
+подразумевается общее количество упоминаний о человеке за весь период времени.
 Выбор сайта осуществляется из списка "Сайт". Чтобы отобразить статистику на панели 
 необходимо нажать кнопку "Применить". Информация на панели может отображаться в одном 
 из нескольких вариантов. В виде таблицы или в виде столбчатой диаграммы, выбирается
@@ -59,3 +60,39 @@
 ![](https://github.com/GeekBrainsRepository/PersonRank/blob/master/review/window7.png)
 
 **Рисунок 10** - Общая статистика в виде таблицы и диаграммы;
+
+## 2.2 Ежедневная статистика
+
+Ежедневная статистика отображает количество добавленных страниц сайта в которых упомянута выбранная
+персона за определенный промежуток времени. Сайт выбирается из списка сайтов. Персона выбирается из 
+списка личностей. С помощью календаря или вручную (через текстовое поле) выбирается период времени.
+Чтобы отобразить статистику на панели необходимо нажать кнопку "Применить".
+
+![](https://github.com/GeekBrainsRepository/PersonRank/blob/master/review/window9.png)
+
+**Рисунок 11** - Выбор ежедневной статистики в меню;
+
+![](https://github.com/GeekBrainsRepository/PersonRank/blob/master/review/window10.png)
+
+**Рисунок 12** - Выбор списка сайтов;
+
+![](https://github.com/GeekBrainsRepository/PersonRank/blob/master/review/window15.png)
+
+**Рисунок 13** - Выбор сайта из списка;
+
+![](https://github.com/GeekBrainsRepository/PersonRank/blob/master/review/window11.png)
+
+**Рисунок 14** - Выбор списка личностей;
+
+![](https://github.com/GeekBrainsRepository/PersonRank/blob/master/review/window16.png)
+
+**Рисунок 15** - Выбор личности из списка;
+
+![](https://github.com/GeekBrainsRepository/PersonRank/blob/master/review/window17.png)
+
+**Рисунок 16** - Выбор периода из календаря;
+
+![](https://github.com/GeekBrainsRepository/PersonRank/blob/master/review/window8.png)
+![](https://github.com/GeekBrainsRepository/PersonRank/blob/master/review/window18.png)
+
+**Рисунок 17** - Отображение ежедневной статистики в виде таблицы или графика;

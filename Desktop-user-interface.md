@@ -95,4 +95,4 @@
 ![](https://github.com/GeekBrainsRepository/PersonRank/blob/master/review/window8.png)
 ![](https://github.com/GeekBrainsRepository/PersonRank/blob/master/review/window18.png)
 
-**Рисунок 17** - Отображение ежедневной статистики в виде таблицы или графика;
+**Рисунок 17** - Ежедневная статистика в виде таблицы и графика.
